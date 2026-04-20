@@ -1,0 +1,17 @@
+@HelpDesk_HostAddress = https://localhost:8000
+
+### Hämta ärenden
+
+GET {{HelpDesk_HostAddress}}/api/tickets
+Accept: application/json
+
+### Skapa ärende
+
+POST {{HelpDesk_HostAddress}}/api/tickets
+Accept: application/json
+Content-Type: application/json
+
+{
+  "subject": "Kan inte logga in på min mail",
+  "description": "Har försökt flera gånger nu, går inte att komma åt min email"
+}

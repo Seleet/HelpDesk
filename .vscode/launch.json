@@ -1,0 +1,11 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "vslsRemoteLaunch",
+            "name": "HelpDesk",
+            "request": "attach",
+            "projectID": "61a0fc32-a567-45cc-be84-50b802e673fc"
+        }
+    ]
+}
